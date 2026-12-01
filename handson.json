@@ -1,0 +1,9 @@
+{
+  "title": "NestJS と Amazon Cognito で認証と認可",
+  "description": "メモの REST API（NestJS）に、Amazon Cognito のサインインと、トークンの検証（認証）・持ち主とグループでの判定（認可）を足していくハンズオン",
+  "category": "security",
+  "tags": [],
+  "publishedAt": "2026-11-20",
+  "visibility": "public",
+  "status": "published"
+}
