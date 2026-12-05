@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs';
 import { fileURLToPath } from 'node:url';
 import { defineConfig } from 'astro/config';
 import starlight from '@astrojs/starlight';
+import handsondo from '@handsondo/starlight';
 import rehypeExternalLinks from 'rehype-external-links';
 import remarkCallout from './src/plugins/remark-callout.mjs';
 import remarkQuestions from './src/plugins/remark-questions.mjs';
@@ -108,6 +109,7 @@ export default defineConfig({
     // starlight より前に登録して、callout 変換を asides より先に走らせる。
     calloutIntegration(),
     starlight({
+      plugins: [handsondo()],
       title: 'NestJS と Amazon Cognito で認証と認可',
       description: 'メモの REST API（NestJS）に、Amazon Cognito のサインインと、トークンの検証（認証）・持ち主とグループでの判定（認可）を足していくハンズオン',
       customCss: [
